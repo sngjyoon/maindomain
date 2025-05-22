@@ -1,6 +1,6 @@
 # maindomain
 
 Todo
-- [ ] change font
+- [x] change font
 - [ ] add layout for home
 - [ ] add light/dark mode
