@@ -2,5 +2,17 @@ body {
     font-family: Helvetica, sans-serif;
     /*background-color: #171717;*/
     margin: 0;
-    padding: 2rem;
+    padding: 4rem;
+}
+
+header {
+    /*text-align: center;*/
+    padding: 0px;
+    /*background-color: #171717;*/
+}
+
+main {
+    display: grid;
+    grid-template-columns:
+    /*gap: 2rem;*/
 }
