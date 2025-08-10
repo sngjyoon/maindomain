@@ -1,14 +1,14 @@
 # maindomain
 
 1. content structure
-- welcome message
-- About link
+- welcome message (hero selection)
+- About link, contact
 - featured post or article (current research, published papers, grants, something I want to highlight)
 - blog link
-- contact
-- social media
 
 2. layout structure
+- add spaces on the left and right
+
 
 Todo
 - [x] change font
