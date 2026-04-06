@@ -14,3 +14,4 @@ Todo
 - [x] change font
 - [ ] add layout for home
 - [ ] add light/dark mode
+- [ ] remove .DS_Store file from all repositories
